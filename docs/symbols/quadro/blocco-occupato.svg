@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="90" viewBox="0 0 120 90" role="img">
+  <title>Sezione di blocco occupata o guasta, senso orientato verso destra</title>
+  <rect x="0.5" y="0.5" width="119" height="89" fill="#cbcbc6" stroke="#8d8d88"/>
+  <rect x="30" y="30" width="60" height="30" fill="#e9e9e4" stroke="#161616" stroke-width="2.5"/>
+  <circle cx="46" cy="45" r="9" fill="#55554f" stroke="#161616" stroke-width="1.8"/>
+  <circle cx="74" cy="45" r="9" fill="#ff2b1c" stroke="#161616" stroke-width="1.8"/>
+  <text x="46" y="24" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#161616" text-anchor="middle">LIB</text>
+  <text x="74" y="24" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#161616" text-anchor="middle">OCC</text>
+  <path d="M24 35 V55 L6 45 Z" fill="#161616"/>
+  <circle cx="18.5" cy="45" r="3.6" fill="#55554f"/>
+  <path d="M96 35 V55 L114 45 Z" fill="#161616"/>
+  <circle cx="101.5" cy="45" r="3.6" fill="#fff3b8"/>
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#161616" text-anchor="middle">BLOCCO</text>
+</svg>

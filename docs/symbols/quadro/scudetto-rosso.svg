@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="90" viewBox="0 0 120 90" role="img">
+  <title>Scudetto di punto di linea: luce rossa fissa</title>
+  <rect x="0.5" y="0.5" width="119" height="89" fill="#cbcbc6" stroke="#8d8d88"/>
+  <rect x="3" y="68" width="114" height="12" fill="#161616"/>
+  <path d="M42 14 H78 V46 L60 62 L42 46 Z" fill="#f2f2ee" stroke="#161616" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="52" cy="27" r="5" fill="#ff2b1c" stroke="#161616" stroke-width="1"/>
+  <circle cx="68" cy="27" r="5" fill="#ff2b1c" stroke="#161616" stroke-width="1"/>
+  <circle cx="60" cy="42" r="5" fill="#ff2b1c" stroke="#161616" stroke-width="1"/>
+  <text x="96" y="42" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#c01818" text-anchor="middle">1</text>
+</svg>
