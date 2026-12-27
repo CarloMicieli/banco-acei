@@ -108,15 +108,15 @@ Il quadro riproduce i binari con una simbologia propria. La regola generale è s
 | **Rossa** | Occupato, oppure punto origine bloccato |
 | **Lampeggiante** | Operazione in corso o controllo mancante |
 
-I simboli seguenti sono disegni originali del progetto. L'aspetto reale cambia secondo epoca e costruttore; il catalogo completo è in [symbols/README.md](symbols/README.md).
+I simboli seguenti sono disegni originali del progetto. L'aspetto reale cambia secondo epoca e costruttore; il catalogo completo è in [symbols/README.md](../symbols/README.md).
 
 ### 3.1 Circuiti di binario
 
 | Simbolo | Stato | Significato |
 | :---: | --- | --- |
-| <img src="symbols/quadro/cdb-libero.svg" width="100" alt="Circuito di binario libero: striscia spenta"> | Spento | Libero, nessun itinerario |
-| <img src="symbols/quadro/cdb-bloccato.svg" width="100" alt="Circuito di binario bloccato da un itinerario: striscia bianca"> | Bianco | Libero e bloccato da un itinerario |
-| <img src="symbols/quadro/cdb-occupato.svg" width="100" alt="Circuito di binario occupato o guasto: striscia rossa"> | Rosso | Occupato o guasto |
+| <img src="../symbols/quadro/cdb-libero.svg" width="100" alt="Circuito di binario libero: striscia spenta"> | Spento | Libero, nessun itinerario |
+| <img src="../symbols/quadro/cdb-bloccato.svg" width="100" alt="Circuito di binario bloccato da un itinerario: striscia bianca"> | Bianco | Libero e bloccato da un itinerario |
+| <img src="../symbols/quadro/cdb-occupato.svg" width="100" alt="Circuito di binario occupato o guasto: striscia rossa"> | Rosso | Occupato o guasto |
 
 ### 3.2 Deviatoi
 
@@ -124,11 +124,11 @@ Si illumina il ramo verso cui il deviatoio è disposto. L'indicazione compare qu
 
 | Simbolo | Stato | Significato |
 | :---: | --- | --- |
-| <img src="symbols/quadro/deviatoio-riposo.svg" width="100" alt="Deviatoio non interessato da itinerari: strisce spente"> | Spento | Non bloccato e non occupato |
-| <img src="symbols/quadro/deviatoio-normale.svg" width="100" alt="Deviatoio bloccato con controllo in posizione normale"> | Bianco sul ramo normale | Bloccato, controllo in posizione normale (N) |
-| <img src="symbols/quadro/deviatoio-rovescio.svg" width="100" alt="Deviatoio bloccato con controllo in posizione rovescia"> | Bianco sul ramo deviato | Bloccato, controllo in posizione rovescia (R) |
-| <img src="symbols/quadro/deviatoio-occupato.svg" width="100" alt="Deviatoio in posizione normale con circuito di binario occupato"> | Rosso | C.d.b. del deviatoio occupato |
-| <img src="symbols/quadro/deviatoio-senza-controllo.svg" width="100" alt="Deviatoio bloccato senza controllo: tratto lampeggiante bianco"> | Lampeggiante | In manovra, oppure **manca il controllo** |
+| <img src="../symbols/quadro/deviatoio-riposo.svg" width="100" alt="Deviatoio non interessato da itinerari: strisce spente"> | Spento | Non bloccato e non occupato |
+| <img src="../symbols/quadro/deviatoio-normale.svg" width="100" alt="Deviatoio bloccato con controllo in posizione normale"> | Bianco sul ramo normale | Bloccato, controllo in posizione normale (N) |
+| <img src="../symbols/quadro/deviatoio-rovescio.svg" width="100" alt="Deviatoio bloccato con controllo in posizione rovescia"> | Bianco sul ramo deviato | Bloccato, controllo in posizione rovescia (R) |
+| <img src="../symbols/quadro/deviatoio-occupato.svg" width="100" alt="Deviatoio in posizione normale con circuito di binario occupato"> | Rosso | C.d.b. del deviatoio occupato |
+| <img src="../symbols/quadro/deviatoio-senza-controllo.svg" width="100" alt="Deviatoio bloccato senza controllo: tratto lampeggiante bianco"> | Lampeggiante | In manovra, oppure **manca il controllo** |
 
 **Controllo** significa due cose insieme: posizione corretta e fermascambiatura efficiente [[2]](#rif-2).
 
@@ -136,9 +136,9 @@ L'**intallonabilità a comando** è un vincolo aggiuntivo, attivato per i deviat
 
 | Simbolo | Stato | Significato |
 | :---: | --- | --- |
-| <img src="symbols/quadro/intallonabilita-non-attiva.svg" width="100" alt="Deviatoio intallonabile a comando: intallonabilità non in atto"> | Spento | Non in atto |
-| <img src="symbols/quadro/intallonabilita-attiva.svg" width="100" alt="Deviatoio intallonabile a comando: intallonabilità in atto"> | Bianco fisso | In atto |
-| <img src="symbols/quadro/intallonabilita-anormale.svg" width="100" alt="Deviatoio intallonabile a comando: anormalità, luce lampeggiante"> | Bianco lampeggiante | Anormalità del dispositivo |
+| <img src="../symbols/quadro/intallonabilita-non-attiva.svg" width="100" alt="Deviatoio intallonabile a comando: intallonabilità non in atto"> | Spento | Non in atto |
+| <img src="../symbols/quadro/intallonabilita-attiva.svg" width="100" alt="Deviatoio intallonabile a comando: intallonabilità in atto"> | Bianco fisso | In atto |
+| <img src="../symbols/quadro/intallonabilita-anormale.svg" width="100" alt="Deviatoio intallonabile a comando: anormalità, luce lampeggiante"> | Bianco lampeggiante | Anormalità del dispositivo |
 
 ### 3.3 Scudetti
 
@@ -146,11 +146,11 @@ Sono l'indicazione più importante: dicono a che punto è l'itinerario.
 
 | Simbolo | Aspetto | Punto origine | Punto finale |
 | :---: | --- | --- | --- |
-| <img src="symbols/quadro/scudetto-bianco.svg" width="100" alt="Scudetto di punto di linea: luce bianca fissa"> | Bianco fisso | A riposo | A riposo |
-| <img src="symbols/quadro/scudetto-bianco-lampeggiante.svg" width="100" alt="Scudetto di punto di linea: luce bianca lampeggiante"> | Bianco lampeggiante | Comando registrato, verifiche in corso | Comando registrato |
-| <img src="symbols/quadro/scudetto-spento.svg" width="100" alt="Scudetto di punto di linea: spento"> | Spento | Anormalità, o punto in uso come finale | Punto finale bloccato |
-| <img src="symbols/quadro/scudetto-rosso.svg" width="100" alt="Scudetto di punto di linea: luce rossa fissa"> | Rosso fisso | **Punto origine bloccato** | – |
-| <img src="symbols/quadro/scudetto-rosso-lampeggiante.svg" width="100" alt="Scudetto di punto di linea: luce rossa lampeggiante"> | Rosso lampeggiante | Bloccamento manuale con `Tm` | – |
+| <img src="../symbols/quadro/scudetto-bianco.svg" width="100" alt="Scudetto di punto di linea: luce bianca fissa"> | Bianco fisso | A riposo | A riposo |
+| <img src="../symbols/quadro/scudetto-bianco-lampeggiante.svg" width="100" alt="Scudetto di punto di linea: luce bianca lampeggiante"> | Bianco lampeggiante | Comando registrato, verifiche in corso | Comando registrato |
+| <img src="../symbols/quadro/scudetto-spento.svg" width="100" alt="Scudetto di punto di linea: spento"> | Spento | Anormalità, o punto in uso come finale | Punto finale bloccato |
+| <img src="../symbols/quadro/scudetto-rosso.svg" width="100" alt="Scudetto di punto di linea: luce rossa fissa"> | Rosso fisso | **Punto origine bloccato** | – |
+| <img src="../symbols/quadro/scudetto-rosso-lampeggiante.svg" width="100" alt="Scudetto di punto di linea: luce rossa lampeggiante"> | Rosso lampeggiante | Bloccamento manuale con `Tm` | – |
 
 Negli impianti più vecchi il bloccamento del punto origine era segnalato da una **freccia rossa** separata, con lo scudetto spento [[3]](#rif-3).
 
@@ -162,15 +162,15 @@ Il quadro ripete le luci effettive del segnale. Nei simboli del progetto lo stan
 
 | Simbolo | Aspetto | Il segnale | Il segnale successivo |
 | :---: | --- | --- | --- |
-| <img src="symbols/quadro/segnale-2-luci-rosso.svg" width="100" alt="Segnale a due luci disposto a via impedita"> | Rosso | **Via impedita** | – |
-| <img src="symbols/quadro/segnale-2-luci-verde.svg" width="100" alt="Segnale a due luci: verde"> | Verde | Via libera | A via libera, corretto tracciato |
-| <img src="symbols/quadro/segnale-2-luci-giallo.svg" width="100" alt="Segnale a due luci: giallo"> | Giallo | Via libera | A via impedita |
-| <img src="symbols/quadro/segnale-2-luci-giallo-lampeggiante.svg" width="100" alt="Segnale a due luci: giallo lampeggiante"> | Giallo lampeggiante | Via libera | A via libera, ma a distanza ridotta da un altro segnale chiuso o disposto per una deviata |
-| <img src="symbols/quadro/segnale-2-luci-giallo-verde.svg" width="100" alt="Segnale a due luci: giallo e verde fissi"> | Giallo e verde fissi | Via libera | A via libera, da impegnare a 30 km/h |
-| <img src="symbols/quadro/segnale-2-luci-giallo-verde-lampeggianti.svg" width="100" alt="Segnale a due luci: giallo e verde lampeggianti insieme"> | Giallo e verde lampeggianti insieme | Via libera | A via libera, da impegnare a 60 km/h (100 km/h se lampeggiano alternati) |
-| <img src="symbols/quadro/segnale-2-luci-rosso-verde.svg" width="100" alt="Segnale a due luci: rosso e verde"> | Rosso sopra verde | Via libera con **conferma di riduzione** a 30, 60 o 100 km/h | A via libera, corretto tracciato |
-| <img src="symbols/quadro/segnale-2-luci-rosso-giallo.svg" width="100" alt="Segnale a due luci: rosso e giallo"> | Rosso sopra giallo | Come sopra | A via impedita |
-| <img src="symbols/quadro/segnale-3-luci-rosso-giallo-giallo.svg" width="100" alt="Segnale a tre luci: rosso e due gialli"> | Rosso sopra due gialli | Via libera con conferma di riduzione a 30 km/h | Arresto a distanza molto ridotta, su binario corto o parzialmente ingombro |
+| <img src="../symbols/quadro/segnale-2-luci-rosso.svg" width="100" alt="Segnale a due luci disposto a via impedita"> | Rosso | **Via impedita** | – |
+| <img src="../symbols/quadro/segnale-2-luci-verde.svg" width="100" alt="Segnale a due luci: verde"> | Verde | Via libera | A via libera, corretto tracciato |
+| <img src="../symbols/quadro/segnale-2-luci-giallo.svg" width="100" alt="Segnale a due luci: giallo"> | Giallo | Via libera | A via impedita |
+| <img src="../symbols/quadro/segnale-2-luci-giallo-lampeggiante.svg" width="100" alt="Segnale a due luci: giallo lampeggiante"> | Giallo lampeggiante | Via libera | A via libera, ma a distanza ridotta da un altro segnale chiuso o disposto per una deviata |
+| <img src="../symbols/quadro/segnale-2-luci-giallo-verde.svg" width="100" alt="Segnale a due luci: giallo e verde fissi"> | Giallo e verde fissi | Via libera | A via libera, da impegnare a 30 km/h |
+| <img src="../symbols/quadro/segnale-2-luci-giallo-verde-lampeggianti.svg" width="100" alt="Segnale a due luci: giallo e verde lampeggianti insieme"> | Giallo e verde lampeggianti insieme | Via libera | A via libera, da impegnare a 60 km/h (100 km/h se lampeggiano alternati) |
+| <img src="../symbols/quadro/segnale-2-luci-rosso-verde.svg" width="100" alt="Segnale a due luci: rosso e verde"> | Rosso sopra verde | Via libera con **conferma di riduzione** a 30, 60 o 100 km/h | A via libera, corretto tracciato |
+| <img src="../symbols/quadro/segnale-2-luci-rosso-giallo.svg" width="100" alt="Segnale a due luci: rosso e giallo"> | Rosso sopra giallo | Come sopra | A via impedita |
+| <img src="../symbols/quadro/segnale-3-luci-rosso-giallo-giallo.svg" width="100" alt="Segnale a tre luci: rosso e due gialli"> | Rosso sopra due gialli | Via libera con conferma di riduzione a 30 km/h | Arresto a distanza molto ridotta, su binario corto o parzialmente ingombro |
 
 La luce rossa sopra un'altra luce **non** significa quindi via impedita. La velocità da rispettare è quella annunciata dall'avviso precedente.
 
@@ -178,13 +178,13 @@ La luce rossa sopra un'altra luce **non** significa quindi via impedita. La velo
 
 | Simbolo | Aspetto | Significato |
 | :---: | --- | --- |
-| <img src="symbols/quadro/segnale-spento.svg" width="100" alt="Segnale spento: manca il controllo"> | Spento | Manca il controllo del segnale: allarme |
-| <img src="symbols/quadro/segnale-avanzamento-attivo.svg" width="100" alt="Segnale di protezione a via impedita con segnale di avanzamento attivo"> | Due luci bianche fisse | Segnale di **avanzamento** attivo |
-| <img src="symbols/quadro/segnale-avanzamento-lampeggiante.svg" width="100" alt="Segnale di protezione a via impedita con segnale di avanzamento a luci lampeggianti"> | Due luci bianche lampeggianti | Avanzamento, con verifica dell'itinerario da parte del macchinista |
-| <img src="symbols/quadro/segnale-avvio-attivo.svg" width="100" alt="Segnale di partenza a via impedita con segnale di avvio a luci blu fisse"> | Due luci blu fisse | Segnale di **avvio** attivo |
-| <img src="symbols/quadro/segnale-avvio-lampeggiante.svg" width="100" alt="Segnale di partenza a via impedita con segnale di avvio a luci blu lampeggianti"> | Due luci blu lampeggianti | Avvio, con verifica dell'itinerario da parte del macchinista |
-| <img src="symbols/quadro/segnale-partenza-condizioni.svg" width="100" alt="Segnale di partenza a via libera con spia delle condizioni accesa"> | Spia bianca sullo stante | Partenza: esistono le condizioni per l'apertura |
-| <img src="symbols/quadro/segnale-partenza-tb.svg" width="100" alt="Segnale di partenza a via impedita con spia lampeggiante per azionamento del Tb"> | Spia lampeggiante | Partenza: è stato azionato il `Tb` |
+| <img src="../symbols/quadro/segnale-spento.svg" width="100" alt="Segnale spento: manca il controllo"> | Spento | Manca il controllo del segnale: allarme |
+| <img src="../symbols/quadro/segnale-avanzamento-attivo.svg" width="100" alt="Segnale di protezione a via impedita con segnale di avanzamento attivo"> | Due luci bianche fisse | Segnale di **avanzamento** attivo |
+| <img src="../symbols/quadro/segnale-avanzamento-lampeggiante.svg" width="100" alt="Segnale di protezione a via impedita con segnale di avanzamento a luci lampeggianti"> | Due luci bianche lampeggianti | Avanzamento, con verifica dell'itinerario da parte del macchinista |
+| <img src="../symbols/quadro/segnale-avvio-attivo.svg" width="100" alt="Segnale di partenza a via impedita con segnale di avvio a luci blu fisse"> | Due luci blu fisse | Segnale di **avvio** attivo |
+| <img src="../symbols/quadro/segnale-avvio-lampeggiante.svg" width="100" alt="Segnale di partenza a via impedita con segnale di avvio a luci blu lampeggianti"> | Due luci blu lampeggianti | Avvio, con verifica dell'itinerario da parte del macchinista |
+| <img src="../symbols/quadro/segnale-partenza-condizioni.svg" width="100" alt="Segnale di partenza a via libera con spia delle condizioni accesa"> | Spia bianca sullo stante | Partenza: esistono le condizioni per l'apertura |
+| <img src="../symbols/quadro/segnale-partenza-tb.svg" width="100" alt="Segnale di partenza a via impedita con spia lampeggiante per azionamento del Tb"> | Spia lampeggiante | Partenza: è stato azionato il `Tb` |
 
 Colori e lampeggio di avanzamento e avvio sono quelli proiettati **verso il treno** [[8]](#rif-8). La ripetizione sul quadro può essere diversa: per l'avanzamento è bianca fissa in [[1]](#rif-1) e [[2]](#rif-2), lampeggiante nell'edizione 1959 [[3]](#rif-3); quella dell'avvio non è descritta nelle fonti lette e il simbolo è una proposta del progetto. Il significato dei due segnali è nel [paragrafo 4.6](#46-segnali-di-avanzamento-e-di-avvio).
 
@@ -192,12 +192,12 @@ Colori e lampeggio di avanzamento e avvio sono quelli proiettati **verso il tren
 
 | Simbolo | Significato |
 | :---: | --- |
-| <img src="symbols/quadro/blocco-libero.svg" width="100" alt="Sezione di blocco libera, senso orientato verso destra"> | Sezione di blocco libera; la freccia accesa indica il senso stabilito |
-| <img src="symbols/quadro/blocco-occupato.svg" width="100" alt="Sezione di blocco occupata o guasta, senso orientato verso destra"> | Sezione di blocco occupata o guasta |
-| <img src="symbols/quadro/annuncio-treno-acceso.svg" width="100" alt="Annuncio treno: treno in avvicinamento"> | Annuncio treno (A.T.): un treno si avvicina; suona anche una suoneria |
-| <img src="symbols/quadro/pl-aperto.svg" width="100" alt="Passaggio a livello con controllo di barriere aperte"> | Passaggio a livello con controllo di barriere aperte |
-| <img src="symbols/quadro/pl-chiuso.svg" width="100" alt="Passaggio a livello con controllo di barriere chiuse"> | Passaggio a livello con controllo di barriere chiuse |
-| <img src="symbols/quadro/pl-senza-controllo.svg" width="100" alt="Passaggio a livello senza controllo di chiusura: luce lampeggiante"> | Manca la concordanza tra comando e posizione delle barriere |
+| <img src="../symbols/quadro/blocco-libero.svg" width="100" alt="Sezione di blocco libera, senso orientato verso destra"> | Sezione di blocco libera; la freccia accesa indica il senso stabilito |
+| <img src="../symbols/quadro/blocco-occupato.svg" width="100" alt="Sezione di blocco occupata o guasta, senso orientato verso destra"> | Sezione di blocco occupata o guasta |
+| <img src="../symbols/quadro/annuncio-treno-acceso.svg" width="100" alt="Annuncio treno: treno in avvicinamento"> | Annuncio treno (A.T.): un treno si avvicina; suona anche una suoneria |
+| <img src="../symbols/quadro/pl-aperto.svg" width="100" alt="Passaggio a livello con controllo di barriere aperte"> | Passaggio a livello con controllo di barriere aperte |
+| <img src="../symbols/quadro/pl-chiuso.svg" width="100" alt="Passaggio a livello con controllo di barriere chiuse"> | Passaggio a livello con controllo di barriere chiuse |
+| <img src="../symbols/quadro/pl-senza-controllo.svg" width="100" alt="Passaggio a livello senza controllo di chiusura: luce lampeggiante"> | Manca la concordanza tra comando e posizione delle barriere |
 
 ## 4. Il banco di manovra
 
@@ -211,8 +211,8 @@ Sono disposti a tavola pitagorica: all'incrocio tra il punto di linea e il binar
 
 | Pulsante | Stato |
 | :---: | --- |
-| <img src="symbols/banco/pulsante-itinerario-riposo.svg" width="80" alt="Pulsante di itinerario a riposo"> | Lampada spenta: a riposo, oppure comando non registrato o già distrutto |
-| <img src="symbols/banco/pulsante-itinerario-registrato.svg" width="80" alt="Pulsante di itinerario con comando registrato: lampada bianca"> | Lampada bianca: **comando registrato** |
+| <img src="../symbols/banco/pulsante-itinerario-riposo.svg" width="80" alt="Pulsante di itinerario a riposo"> | Lampada spenta: a riposo, oppure comando non registrato o già distrutto |
+| <img src="../symbols/banco/pulsante-itinerario-registrato.svg" width="80" alt="Pulsante di itinerario con comando registrato: lampada bianca"> | Lampada bianca: **comando registrato** |
 
 | Azione | Effetto |
 | --- | --- |
@@ -228,10 +228,10 @@ Ce n'è una per ogni punto origine.
 
 | Levetta | Posizione | Effetto |
 | :---: | --- | --- |
-| <img src="symbols/banco/levetta-tl-tm-riposo.svg" width="80" alt="Levetta Tl/Tm verticale: riposo"> | Verticale | Riposo |
-| <img src="symbols/banco/levetta-tl-tm-origine-bloccata.svg" width="80" alt="Levetta Tl/Tm verticale con lampada rossa fissa: punto origine bloccato"> | Verticale, lampada rossa fissa | Punto origine bloccato dall'itinerario |
-| <img src="symbols/banco/levetta-tl-tm-destra.svg" width="80" alt="Levetta Tl/Tm a destra (Tm): bloccamento manuale, lampada rossa lampeggiante"> | **Destra: `Tm`** | Bloccamento manuale del percorso, secondo la posizione attuale dei deviatoi; lampada rossa lampeggiante |
-| <img src="symbols/banco/levetta-tl-tm-sinistra.svg" width="80" alt="Levetta Tl/Tm a sinistra (Tl), spiombata: liberazione artificiale del punto origine"> | **Sinistra: `Tl`**, piombata | Liberazione artificiale del punto origine |
+| <img src="../symbols/banco/levetta-tl-tm-riposo.svg" width="80" alt="Levetta Tl/Tm verticale: riposo"> | Verticale | Riposo |
+| <img src="../symbols/banco/levetta-tl-tm-origine-bloccata.svg" width="80" alt="Levetta Tl/Tm verticale con lampada rossa fissa: punto origine bloccato"> | Verticale, lampada rossa fissa | Punto origine bloccato dall'itinerario |
+| <img src="../symbols/banco/levetta-tl-tm-destra.svg" width="80" alt="Levetta Tl/Tm a destra (Tm): bloccamento manuale, lampada rossa lampeggiante"> | **Destra: `Tm`** | Bloccamento manuale del percorso, secondo la posizione attuale dei deviatoi; lampada rossa lampeggiante |
+| <img src="../symbols/banco/levetta-tl-tm-sinistra.svg" width="80" alt="Levetta Tl/Tm a sinistra (Tl), spiombata: liberazione artificiale del punto origine"> | **Sinistra: `Tl`**, piombata | Liberazione artificiale del punto origine |
 
 `Tm` e `Tl` sono opposti: uno blocca, l'altro libera.
 
@@ -241,19 +241,19 @@ Ce n'è una per ogni segnale. La posizione ordinaria è **a destra**, non vertic
 
 | Levetta | Posizione | Effetto |
 | :---: | --- | --- |
-| <img src="symbols/banco/levetta-tb-s-destra.svg" width="80" alt="Levetta Tb/S a destra: manovra automatica del segnale"> | **Destra** | Manovra automatica: il segnale si apre quando l'itinerario è pronto |
-| <img src="symbols/banco/levetta-tb-s-verticale.svg" width="80" alt="Levetta Tb/S verticale: segnale mantenuto a via impedita"> | Verticale | Segnale chiuso, o trattenuto a via impedita |
-| <img src="symbols/banco/levetta-tb-s-sinistra.svg" width="80" alt="Levetta Tb/S a sinistra (Tb), spiombata: soccorso"> | **Sinistra: `Tb`**, piombata | Soccorso: supera alcune condizioni mancanti, ma non dà la via libera |
+| <img src="../symbols/banco/levetta-tb-s-destra.svg" width="80" alt="Levetta Tb/S a destra: manovra automatica del segnale"> | **Destra** | Manovra automatica: il segnale si apre quando l'itinerario è pronto |
+| <img src="../symbols/banco/levetta-tb-s-verticale.svg" width="80" alt="Levetta Tb/S verticale: segnale mantenuto a via impedita"> | Verticale | Segnale chiuso, o trattenuto a via impedita |
+| <img src="../symbols/banco/levetta-tb-s-sinistra.svg" width="80" alt="Levetta Tb/S a sinistra (Tb), spiombata: soccorso"> | **Sinistra: `Tb`**, piombata | Soccorso: supera alcune condizioni mancanti, ma non dà la via libera |
 
 ### 4.4 Levetta D: deviatoio
 
 | Levetta | Posizione | Effetto |
 | :---: | --- | --- |
-| <img src="symbols/banco/levetta-d-automatico-normale.svg" width="80" alt="Levetta D verticale, controllo normale"> | Verticale | Automatico: lo comandano gli itinerari. Lampada bianca = controllo normale |
-| <img src="symbols/banco/levetta-d-automatico-rovescio.svg" width="80" alt="Levetta D verticale, controllo rovescio"> | Verticale | Automatico. Lampada blu = controllo rovescio |
-| <img src="symbols/banco/levetta-d-confermato-normale.svg" width="80" alt="Levetta D a sinistra: comando individuale in posizione normale"> | Sinistra | Comando individuale in normale |
-| <img src="symbols/banco/levetta-d-confermato-rovescio.svg" width="80" alt="Levetta D a destra: comando individuale in posizione rovescia"> | Destra | Comando individuale in rovescio |
-| <img src="symbols/banco/levetta-d-senza-controllo.svg" width="80" alt="Levetta D verticale, mancanza di controllo in posizione normale: lampada lampeggiante"> | Lampada lampeggiante | In manovra, oppure manca il controllo |
+| <img src="../symbols/banco/levetta-d-automatico-normale.svg" width="80" alt="Levetta D verticale, controllo normale"> | Verticale | Automatico: lo comandano gli itinerari. Lampada bianca = controllo normale |
+| <img src="../symbols/banco/levetta-d-automatico-rovescio.svg" width="80" alt="Levetta D verticale, controllo rovescio"> | Verticale | Automatico. Lampada blu = controllo rovescio |
+| <img src="../symbols/banco/levetta-d-confermato-normale.svg" width="80" alt="Levetta D a sinistra: comando individuale in posizione normale"> | Sinistra | Comando individuale in normale |
+| <img src="../symbols/banco/levetta-d-confermato-rovescio.svg" width="80" alt="Levetta D a destra: comando individuale in posizione rovescia"> | Destra | Comando individuale in rovescio |
+| <img src="../symbols/banco/levetta-d-senza-controllo.svg" width="80" alt="Levetta D verticale, mancanza di controllo in posizione normale: lampada lampeggiante"> | Lampada lampeggiante | In manovra, oppure manca il controllo |
 
 - Una levetta lasciata a sinistra o a destra **impedisce la registrazione** degli itinerari che richiedono la posizione opposta. Dopo l'uso va riportata verticale.
 - In molti banchi le lampade si accendono solo dopo aver azionato `Tacc`.
@@ -267,15 +267,15 @@ Si usano solo in caso di anormalità. Sono piombati perché escludono un control
 
 | Tasto | Funzione | Che cosa esclude |
 | :---: | --- | --- |
-| <img src="symbols/banco/levetta-tbd-riposo.svg" width="80" alt="Levetta TbD (immobilizzazione deviatoi) a riposo, sigillata"><br>`TbD` | Manovra di un deviatoio con c.d.b. di immobilizzazione occupato | La libertà del c.d.b. |
-| <img src="symbols/banco/levetta-tcd-riposo.svg" width="80" alt="Levetta TcD (controllo deviatoi) a riposo, sigillata"><br>`TcD` | Manovra di un deviatoio senza controllo della posizione iniziale | Il controllo iniziale |
-| <img src="symbols/banco/levetta-tcpl-riposo.svg" width="80" alt="Levetta TcPL (controllo passaggio a livello) a riposo, sigillata"><br>`TcPL` | Soccorso per la mancanza di controllo di un passaggio a livello | Il controllo delle barriere |
-| <img src="symbols/banco/levetta-tld-riposo.svg" width="80" alt="Levetta TlD a riposo, sigillata, lampada bianca accesa"><br>`TlD` | Liberazione artificiale di un c.d.b. del percorso, con il tabulatore | L'occupazione di quel c.d.b. |
-| <img src="symbols/banco/levetta-tz-riposo.svg" width="80" alt="Levetta Tz a riposo, sigillata, lampada bianca accesa"><br>`Tz` | Attiva il segnale di avanzamento o di avvio | **Tutte le condizioni di sicurezza** |
+| <img src="../symbols/banco/levetta-tbd-riposo.svg" width="80" alt="Levetta TbD (immobilizzazione deviatoi) a riposo, sigillata"><br>`TbD` | Manovra di un deviatoio con c.d.b. di immobilizzazione occupato | La libertà del c.d.b. |
+| <img src="../symbols/banco/levetta-tcd-riposo.svg" width="80" alt="Levetta TcD (controllo deviatoi) a riposo, sigillata"><br>`TcD` | Manovra di un deviatoio senza controllo della posizione iniziale | Il controllo iniziale |
+| <img src="../symbols/banco/levetta-tcpl-riposo.svg" width="80" alt="Levetta TcPL (controllo passaggio a livello) a riposo, sigillata"><br>`TcPL` | Soccorso per la mancanza di controllo di un passaggio a livello | Il controllo delle barriere |
+| <img src="../symbols/banco/levetta-tld-riposo.svg" width="80" alt="Levetta TlD a riposo, sigillata, lampada bianca accesa"><br>`TlD` | Liberazione artificiale di un c.d.b. del percorso, con il tabulatore | L'occupazione di quel c.d.b. |
+| <img src="../symbols/banco/levetta-tz-riposo.svg" width="80" alt="Levetta Tz a riposo, sigillata, lampada bianca accesa"><br>`Tz` | Attiva il segnale di avanzamento o di avvio | **Tutte le condizioni di sicurezza** |
 
 Il **tabulatore** serve a comporre il numero del c.d.b. da liberare. Nei banchi più vecchi c'era un tasto `Tlb` per ogni circuito.
 
-<img src="symbols/banco/tabulatore-cdb.svg" width="164" alt="Tabulatore numerico dei circuiti di binario">
+<img src="../symbols/banco/tabulatore-cdb.svg" width="164" alt="Tabulatore numerico dei circuiti di binario">
 
 **`Tb` e `Tz` non sono equivalenti.** Con `Tb` l'itinerario resta formato e bloccato, e il segnale di soccorso si spegne al passaggio del treno. Con `Tz` non c'è alcuna garanzia e il segnale resta acceso finché la levetta non torna normale.
 
@@ -323,7 +323,7 @@ Tacitare una suoneria non risolve l'anormalità. Finché è tacitata, un secondo
 
 Gli esempi usano una stazione di fantasia su linea a semplice binario, con due binari e blocco conta-assi. I deviatoi si supporranno privi di intallonabilità a comando e i c.d.b. non codificati.
 
-![Quadro della stazione di esempio](symbols/esempi/stazione-esempio.svg)
+![Quadro della stazione di esempio](../symbols/esempi/stazione-esempio.svg)
 
 - **A** e **B**: segnali di protezione. **C**, **D**: partenze verso levante. **E**, **F**: partenze verso ponente.
 - **D1** e **D2**: in posizione normale portano al binario I, in rovescia al binario II.

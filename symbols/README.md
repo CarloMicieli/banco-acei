@@ -1,6 +1,6 @@
 # Simboli ACEI
 
-Simboli SVG del quadro luminoso e del banco di manovra, disegnati per Rusty Rails. Il significato operativo è spiegato in [INSTRUZIONI_ACEI.md](../INSTRUZIONI_ACEI.md).
+Simboli SVG del quadro luminoso e del banco di manovra, disegnati per Rusty Rails. Il significato operativo è spiegato in [INSTRUZIONI_ACEI.md](../docs/INSTRUZIONI_ACEI.md).
 
 Sono una **prima serie**: disegni originali ispirati alla simbologia descritta nelle fonti, non riproduzioni certificate di un impianto o di un costruttore.
 
