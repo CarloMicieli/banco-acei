@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="24" viewBox="12 33 102 24" role="img">
+  <line x1="14" y1="45" x2="100" y2="45" stroke="#161616" stroke-width="3"/>
+  <line x1="14" y1="34" x2="14" y2="56" stroke="#161616" stroke-width="3"/>
+  <circle cx="102" cy="45" r="10" fill="#ff2b1c" stroke="#161616" stroke-width="2.0"/>
+</svg>
