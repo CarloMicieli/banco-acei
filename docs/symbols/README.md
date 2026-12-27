@@ -19,7 +19,7 @@ Sono una **prima serie**: disegni originali ispirati alla simbologia descritta n
 | Rosso | `#ff2b1c` | Occupazione, via impedita, punto origine bloccato |
 | Verde | `#1fc92b` | Via libera |
 | Giallo | `#ffc21a` | Avviso di via impedita |
-| Blu | `#2f9bff` | Controllo rovescio, barriere aperte |
+| Blu | `#2f9bff` | Controllo rovescio, barriere aperte, segnale di avvio |
 | Fondo | `#cbcbc6` | Tessera |
 
 ## Quadro luminoso
@@ -53,12 +53,20 @@ Sono una **prima serie**: disegni originali ispirati alla simbologia descritta n
 | <img src="quadro/scudetto-spento.svg" width="90" alt=""> | [`scudetto-spento.svg`](quadro/scudetto-spento.svg) | Scudetto di punto di linea: spento |
 | <img src="quadro/scudetto-stazione.svg" width="90" alt=""> | [`scudetto-stazione.svg`](quadro/scudetto-stazione.svg) | Scudetto di punto di stazione, con numero romano |
 | <img src="quadro/segnale-1-luce-rosso.svg" width="90" alt=""> | [`segnale-1-luce-rosso.svg`](quadro/segnale-1-luce-rosso.svg) | Segnale a una luce disposto a via impedita |
+| <img src="quadro/segnale-2-luci-giallo-lampeggiante.svg" width="90" alt=""> | [`segnale-2-luci-giallo-lampeggiante.svg`](quadro/segnale-2-luci-giallo-lampeggiante.svg) | Segnale a due luci: giallo lampeggiante |
+| <img src="quadro/segnale-2-luci-giallo-verde-lampeggianti.svg" width="90" alt=""> | [`segnale-2-luci-giallo-verde-lampeggianti.svg`](quadro/segnale-2-luci-giallo-verde-lampeggianti.svg) | Segnale a due luci: giallo e verde lampeggianti insieme |
+| <img src="quadro/segnale-2-luci-giallo-verde.svg" width="90" alt=""> | [`segnale-2-luci-giallo-verde.svg`](quadro/segnale-2-luci-giallo-verde.svg) | Segnale a due luci: giallo e verde fissi |
 | <img src="quadro/segnale-2-luci-giallo.svg" width="90" alt=""> | [`segnale-2-luci-giallo.svg`](quadro/segnale-2-luci-giallo.svg) | Segnale a due luci: giallo |
 | <img src="quadro/segnale-2-luci-rosso-giallo.svg" width="90" alt=""> | [`segnale-2-luci-rosso-giallo.svg`](quadro/segnale-2-luci-rosso-giallo.svg) | Segnale a due luci: rosso e giallo |
+| <img src="quadro/segnale-2-luci-rosso-verde.svg" width="90" alt=""> | [`segnale-2-luci-rosso-verde.svg`](quadro/segnale-2-luci-rosso-verde.svg) | Segnale a due luci: rosso e verde |
 | <img src="quadro/segnale-2-luci-rosso.svg" width="90" alt=""> | [`segnale-2-luci-rosso.svg`](quadro/segnale-2-luci-rosso.svg) | Segnale a due luci disposto a via impedita |
 | <img src="quadro/segnale-2-luci-verde.svg" width="90" alt=""> | [`segnale-2-luci-verde.svg`](quadro/segnale-2-luci-verde.svg) | Segnale a due luci: verde |
+| <img src="quadro/segnale-3-luci-rosso-giallo-giallo.svg" width="90" alt=""> | [`segnale-3-luci-rosso-giallo-giallo.svg`](quadro/segnale-3-luci-rosso-giallo-giallo.svg) | Segnale a tre luci: rosso e due gialli |
 | <img src="quadro/segnale-avanzamento-attivo.svg" width="90" alt=""> | [`segnale-avanzamento-attivo.svg`](quadro/segnale-avanzamento-attivo.svg) | Segnale di protezione a via impedita con segnale di avanzamento attivo |
+| <img src="quadro/segnale-avanzamento-lampeggiante.svg" width="90" alt=""> | [`segnale-avanzamento-lampeggiante.svg`](quadro/segnale-avanzamento-lampeggiante.svg) | Segnale di protezione a via impedita con segnale di avanzamento a luci lampeggianti |
 | <img src="quadro/segnale-avanzamento-spento.svg" width="90" alt=""> | [`segnale-avanzamento-spento.svg`](quadro/segnale-avanzamento-spento.svg) | Segnale di protezione con segnale di avanzamento spento |
+| <img src="quadro/segnale-avvio-attivo.svg" width="90" alt=""> | [`segnale-avvio-attivo.svg`](quadro/segnale-avvio-attivo.svg) | Segnale di partenza a via impedita con segnale di avvio a luci blu fisse |
+| <img src="quadro/segnale-avvio-lampeggiante.svg" width="90" alt=""> | [`segnale-avvio-lampeggiante.svg`](quadro/segnale-avvio-lampeggiante.svg) | Segnale di partenza a via impedita con segnale di avvio a luci blu lampeggianti |
 | <img src="quadro/segnale-avviso-giallo.svg" width="90" alt=""> | [`segnale-avviso-giallo.svg`](quadro/segnale-avviso-giallo.svg) | Segnale di avviso isolato: avviso di via impedita |
 | <img src="quadro/segnale-avviso-verde.svg" width="90" alt=""> | [`segnale-avviso-verde.svg`](quadro/segnale-avviso-verde.svg) | Segnale di avviso isolato: avviso di via libera |
 | <img src="quadro/segnale-partenza-condizioni.svg" width="90" alt=""> | [`segnale-partenza-condizioni.svg`](quadro/segnale-partenza-condizioni.svg) | Segnale di partenza a via libera con spia delle condizioni accesa |
@@ -103,7 +111,7 @@ Sono una **prima serie**: disegni originali ispirati alla simbologia descritta n
 
 ## Da disegnare
 
-- Segnali a tre luci, segnali bassi e segnali con vela quadra
+- Altri aspetti dei segnali a tre luci, segnali a candeliere, segnali bassi e segnali con vela quadra
 - Deviatoi inglesi, fermadeviatoi e scarpe fermacarri
 - Levette `PL`, `Fd`, `Te`, `Tsm`, `Tbo`, `Tcl`, `Bj`, `Dis`, `TP`
 - Tasti del blocco conta-assi e del blocco banalizzato

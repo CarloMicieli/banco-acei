@@ -156,21 +156,37 @@ Negli impianti più vecchi il bloccamento del punto origine era segnalato da una
 
 ### 3.4 Segnali
 
-Il quadro ripete le luci effettive del segnale. Nei simboli del progetto lo stante è dalla parte da cui arriva il treno e la luce più lontana dallo stante è la più alta.
+Il quadro ripete le luci effettive del segnale. Nei simboli del progetto lo stante è dalla parte da cui arriva il treno e la luce più lontana dallo stante è la più alta. Il quadro illustrato da Segnali Ferroviari Italiani indica le luci dall'alto con I, II e III [[4]](#rif-4).
+
+**Aspetti principali** di un segnale di 1ª categoria con avviso accoppiato [[8]](#rif-8):
+
+| Simbolo | Aspetto | Il segnale | Il segnale successivo |
+| :---: | --- | --- | --- |
+| <img src="symbols/quadro/segnale-2-luci-rosso.svg" width="100" alt="Segnale a due luci disposto a via impedita"> | Rosso | **Via impedita** | – |
+| <img src="symbols/quadro/segnale-2-luci-verde.svg" width="100" alt="Segnale a due luci: verde"> | Verde | Via libera | A via libera, corretto tracciato |
+| <img src="symbols/quadro/segnale-2-luci-giallo.svg" width="100" alt="Segnale a due luci: giallo"> | Giallo | Via libera | A via impedita |
+| <img src="symbols/quadro/segnale-2-luci-giallo-lampeggiante.svg" width="100" alt="Segnale a due luci: giallo lampeggiante"> | Giallo lampeggiante | Via libera | A via libera, ma a distanza ridotta da un altro segnale chiuso o disposto per una deviata |
+| <img src="symbols/quadro/segnale-2-luci-giallo-verde.svg" width="100" alt="Segnale a due luci: giallo e verde fissi"> | Giallo e verde fissi | Via libera | A via libera, da impegnare a 30 km/h |
+| <img src="symbols/quadro/segnale-2-luci-giallo-verde-lampeggianti.svg" width="100" alt="Segnale a due luci: giallo e verde lampeggianti insieme"> | Giallo e verde lampeggianti insieme | Via libera | A via libera, da impegnare a 60 km/h (100 km/h se lampeggiano alternati) |
+| <img src="symbols/quadro/segnale-2-luci-rosso-verde.svg" width="100" alt="Segnale a due luci: rosso e verde"> | Rosso sopra verde | Via libera con **conferma di riduzione** a 30, 60 o 100 km/h | A via libera, corretto tracciato |
+| <img src="symbols/quadro/segnale-2-luci-rosso-giallo.svg" width="100" alt="Segnale a due luci: rosso e giallo"> | Rosso sopra giallo | Come sopra | A via impedita |
+| <img src="symbols/quadro/segnale-3-luci-rosso-giallo-giallo.svg" width="100" alt="Segnale a tre luci: rosso e due gialli"> | Rosso sopra due gialli | Via libera con conferma di riduzione a 30 km/h | Arresto a distanza molto ridotta, su binario corto o parzialmente ingombro |
+
+La luce rossa sopra un'altra luce **non** significa quindi via impedita. La velocità da rispettare è quella annunciata dall'avviso precedente.
+
+**Segnali di soccorso e spie**
 
 | Simbolo | Aspetto | Significato |
 | :---: | --- | --- |
-| <img src="symbols/quadro/segnale-2-luci-rosso.svg" width="100" alt="Segnale a due luci disposto a via impedita"> | Rosso | Via impedita |
-| <img src="symbols/quadro/segnale-2-luci-verde.svg" width="100" alt="Segnale a due luci: verde"> | Verde | Via libera |
-| <img src="symbols/quadro/segnale-2-luci-giallo.svg" width="100" alt="Segnale a due luci: giallo"> | Giallo | Via libera con avviso di via impedita |
-| <img src="symbols/quadro/segnale-2-luci-rosso-giallo.svg" width="100" alt="Segnale a due luci: rosso e giallo"> | Rosso e giallo | Via libera con riduzione di velocità in deviata e avviso di via impedita |
 | <img src="symbols/quadro/segnale-spento.svg" width="100" alt="Segnale spento: manca il controllo"> | Spento | Manca il controllo del segnale: allarme |
-| <img src="symbols/quadro/segnale-avanzamento-attivo.svg" width="100" alt="Segnale di protezione a via impedita con segnale di avanzamento attivo"> | Rosso e due luci bianche | Segnale di avanzamento attivo |
+| <img src="symbols/quadro/segnale-avanzamento-attivo.svg" width="100" alt="Segnale di protezione a via impedita con segnale di avanzamento attivo"> | Due luci bianche fisse | Segnale di **avanzamento** attivo |
+| <img src="symbols/quadro/segnale-avanzamento-lampeggiante.svg" width="100" alt="Segnale di protezione a via impedita con segnale di avanzamento a luci lampeggianti"> | Due luci bianche lampeggianti | Avanzamento, con verifica dell'itinerario da parte del macchinista |
+| <img src="symbols/quadro/segnale-avvio-attivo.svg" width="100" alt="Segnale di partenza a via impedita con segnale di avvio a luci blu fisse"> | Due luci blu fisse | Segnale di **avvio** attivo |
+| <img src="symbols/quadro/segnale-avvio-lampeggiante.svg" width="100" alt="Segnale di partenza a via impedita con segnale di avvio a luci blu lampeggianti"> | Due luci blu lampeggianti | Avvio, con verifica dell'itinerario da parte del macchinista |
 | <img src="symbols/quadro/segnale-partenza-condizioni.svg" width="100" alt="Segnale di partenza a via libera con spia delle condizioni accesa"> | Spia bianca sullo stante | Partenza: esistono le condizioni per l'apertura |
 | <img src="symbols/quadro/segnale-partenza-tb.svg" width="100" alt="Segnale di partenza a via impedita con spia lampeggiante per azionamento del Tb"> | Spia lampeggiante | Partenza: è stato azionato il `Tb` |
 
-- Il **segnale di avanzamento** era chiamato *segnale di chiamata* nei testi più vecchi. Le fonti divergono sulla sua ripetizione: fissa in [[1]](#rif-1) e [[2]](#rif-2), lampeggiante nell'edizione 1959 [[3]](#rif-3).
-- Il quadro illustrato da Segnali Ferroviari Italiani indica le luci dall'alto con I, II e III [[4]](#rif-4).
+Colori e lampeggio di avanzamento e avvio sono quelli proiettati **verso il treno** [[8]](#rif-8). La ripetizione sul quadro può essere diversa: per l'avanzamento è bianca fissa in [[1]](#rif-1) e [[2]](#rif-2), lampeggiante nell'edizione 1959 [[3]](#rif-3); quella dell'avvio non è descritta nelle fonti lette e il simbolo è una proposta del progetto. Il significato dei due segnali è nel [paragrafo 4.6](#46-segnali-di-avanzamento-e-di-avvio).
 
 ### 3.5 Blocco, annuncio treni e passaggi a livello
 
@@ -255,15 +271,36 @@ Si usano solo in caso di anormalità. Sono piombati perché escludono un control
 | <img src="symbols/banco/levetta-tcd-riposo.svg" width="80" alt="Levetta TcD (controllo deviatoi) a riposo, sigillata"><br>`TcD` | Manovra di un deviatoio senza controllo della posizione iniziale | Il controllo iniziale |
 | <img src="symbols/banco/levetta-tcpl-riposo.svg" width="80" alt="Levetta TcPL (controllo passaggio a livello) a riposo, sigillata"><br>`TcPL` | Soccorso per la mancanza di controllo di un passaggio a livello | Il controllo delle barriere |
 | <img src="symbols/banco/levetta-tld-riposo.svg" width="80" alt="Levetta TlD a riposo, sigillata, lampada bianca accesa"><br>`TlD` | Liberazione artificiale di un c.d.b. del percorso, con il tabulatore | L'occupazione di quel c.d.b. |
-| <img src="symbols/banco/levetta-tz-riposo.svg" width="80" alt="Levetta Tz a riposo, sigillata, lampada bianca accesa"><br>`Tz` | Attiva il segnale di avanzamento | **Tutte le condizioni di sicurezza** |
+| <img src="symbols/banco/levetta-tz-riposo.svg" width="80" alt="Levetta Tz a riposo, sigillata, lampada bianca accesa"><br>`Tz` | Attiva il segnale di avanzamento o di avvio | **Tutte le condizioni di sicurezza** |
 
 Il **tabulatore** serve a comporre il numero del c.d.b. da liberare. Nei banchi più vecchi c'era un tasto `Tlb` per ogni circuito.
 
 <img src="symbols/banco/tabulatore-cdb.svg" width="164" alt="Tabulatore numerico dei circuiti di binario">
 
-**`Tb` e `Tz` non sono equivalenti.** Con `Tb` l'itinerario resta formato e bloccato, e il segnale di avanzamento si spegne al passaggio del treno. Con `Tz` non c'è alcuna garanzia e il segnale resta acceso finché la levetta non torna normale.
+**`Tb` e `Tz` non sono equivalenti.** Con `Tb` l'itinerario resta formato e bloccato, e il segnale di soccorso si spegne al passaggio del treno. Con `Tz` non c'è alcuna garanzia e il segnale resta acceso finché la levetta non torna normale.
 
-### 4.6 Altri comandi e lampade
+### 4.6 Segnali di avanzamento e di avvio
+
+Autorizzano il treno a superare un segnale chiuso o spento [[8]](#rif-8). Nei testi più vecchi l'avanzamento si chiama *segnale di chiamata*.
+
+| | Avanzamento | Avvio |
+| --- | --- | --- |
+| **Luci verso il treno** | Due bianche, orizzontali | Due blu, orizzontali |
+| **Dove** | Segnali di protezione e di partenza interni | Segnali di partenza, anche esterni; protezione di bivi e posti di comunicazione |
+| **Blocco** | – | Richiede la **via libera di blocco** |
+| **Fino a dove** | Al segnale successivo, dove il treno si ferma **anche se è a via libera** | Verso la linea |
+
+In entrambi i casi il treno riparte dopo la fermata, con **marcia a vista** e a non più di **30 km/h** sull'itinerario, che potrebbe non essere libero.
+
+| Luci | Livello di degrado | Che cosa deve fare il macchinista |
+| --- | --- | --- |
+| **Fisse** | 1° | Procedere come sopra |
+| **Lampeggianti** | 2° | Ricevere gli ordini sull'itinerario, **fermarsi prima di ogni deviatoio** e verificarne la disposizione |
+
+> [!NOTE]
+> La distinzione ricorda quella tra `Tb` (itinerario controllato dall'apparato) e `Tz` (nessun controllo). È però una deduzione: nessuna delle fonti lette associa espressamente le luci fisse al `Tb` e le lampeggianti al `Tz`.
+
+### 4.7 Altri comandi e lampade
 
 | Sigla | Funzione |
 | --- | --- |
@@ -272,7 +309,7 @@ Il **tabulatore** serve a comporre il numero del c.d.b. da liberare. Nei banchi 
 | `N` / `R` | Alimentazione normale / di riserva |
 | `Te` | Ripristina i controlli dei deviatoi persi per mancanza dell'energia a 48 V |
 | `Tsm` | Sopprime manualmente la codifica dei c.d.b. |
-| `Tbo` | Ricevimento su binario parzialmente ingombro |
+| `Tbo` | Ricevimento su binario parzialmente ingombro, con aspetto rosso-giallo-giallo. In alcune località si accende anche una **I** luminosa [[8]](#rif-8) |
 | `Tcl` | Esclude le condizioni dei deviatoi laterali |
 | `Bj` | Protegge un binario interrotto impedendo le partenze verso di esso |
 | `RD` | Riscaldamento dei deviatoi |
@@ -360,7 +397,7 @@ Situazione: D1 è in posizione normale; un treno si avvicina da ponente.
 4. L'apparato trova liberi 1, 2, II e 3, e il segnale D a via impedita. La striscia 1-2-II diventa bianca e lo scudetto `II` si spegne.
 5. D1 raggiunge il controllo: lampada blu fissa.
 6. Lo scudetto `1` diventa rosso fisso, come la lampada `Tl/Tm 1`.
-7. Il segnale A si apre con riduzione di velocità, perché il percorso è in deviata, e con avviso di via impedita, perché D è chiuso.
+7. Il segnale A si apre al **rosso sopra giallo**: riduzione di velocità, perché il percorso è in deviata, e avviso di via impedita, perché D è chiuso.
 
 ### 6.4 Particolarità delle partenze
 
@@ -456,7 +493,7 @@ L'arrivo va comandato per primo. In quest'ordine la verifica che C sia a via imp
 - c.d.b. di **occupazione permanente** occupato o guasto;
 - **deviatoio** senza controllo.
 
-Se in questi casi l'anormalità non si risolve, resta il movimento a via impedita, con `Tz` per gli arrivi ([9.6](#96-uso-di-tz)).
+Se in questi casi l'anormalità non si risolve, resta il movimento a via impedita, con `Tz` ([9.6](#96-uso-di-tz)) o con prescrizione al treno.
 
 La mancanza della via libera di blocco non si supera con `Tb`: si applicano le norme sul distanziamento dei treni.
 
@@ -496,7 +533,7 @@ Se il motore non è alimentato, controlla l'interruttore a scatto; in ultima ist
 1. Fai visitare il binario: veicoli, corpi estranei a contatto con le rotaie, **rotaie rotte**.
 2. Con una rotaia rotta il binario si interrompe: nessun tasto di soccorso.
 3. Se il binario è integro e libero, considera guasto il circuito.
-4. Con il comando registrato, spiomba `Tb/S` e portala a sinistra. L'itinerario si blocca e, per un arrivo, si attiva il segnale di avanzamento.
+4. Con il comando registrato, spiomba `Tb/S` e portala a sinistra. L'itinerario si blocca e si attiva il segnale di avanzamento (arrivi) o di avvio (partenze), dove esiste.
 5. Dopo che il treno ha superato il segnale, riporta la levetta a destra.
 
 Un guasto che mostra **libero** un circuito occupato è molto più raro e più pericoloso. Se il segnale non si chiude al passaggio del treno, porta subito `Tb/S` in verticale.
@@ -534,7 +571,7 @@ Le strisce bianche scompaiono; il circuito guasto **resta rosso**. Se era l'ulti
 6. Spiomba e aziona `Tz`, per **un solo treno**. Suona una suoneria non tacitabile.
 7. Riporta `Tz` normale appena il treno ha superato il segnale.
 
-Per una partenza va accertata anche la via libera di blocco.
+Per una partenza va accertata anche la via libera di blocco, richiesta dal segnale di avvio.
 
 ### 9.7 Scheda rapida dei soccorsi
 
@@ -545,6 +582,7 @@ Per una partenza va accertata anche la via libera di blocco.
 | Deviatoio immobilizzato da c.d.b. | `Tacc` + `TbD` + `D` | Veicoli fermi e fuori dal deviatoio |
 | Controllo del deviatoio caduto | `Tacc` + `TcD` + `D` | Visita sul posto |
 | PL senza controllo di chiusura | `TcPL` | Barriere chiuse, o attraversamento protetto |
+| Segnale spento o incerto | `Tb/S` verticale | Tenerlo a via impedita; se non è possibile, segnale d'arresto a mano o prescrizioni al treno [[8]](#rif-8) |
 | Punto origine non liberato | `Tl` | Treno passato, o fermo prima del segnale |
 | Percorso non liberato | Tabulatore + `TlD` | Treno completo e fuori dall'itinerario |
 
@@ -555,7 +593,7 @@ Per una partenza va accertata anche la via libera di blocco.
 Dove ci sono i **segnali bassi**, gli istradamenti si comandano come gli itinerari, con tre differenze [[1]](#rif-1) [[3]](#rif-3):
 
 - il bloccamento avviene **senza verificare che la via sia libera**, perché una manovra può raggiungere veicoli fermi;
-- il segnale basso si chiude quando l'**ultimo** asse libera il c.d.b. a monte, così resta visibile anche a una locomotiva che spinge;
+- il segnale basso si chiude quando l'**ultimo** asse libera il c.d.b. a monte, così resta visibile anche a una locomotiva che spinge. Le due luci bianche sono orizzontali per la fermata e verticali per il libero passaggio [[8]](#rif-8);
 - la liberazione artificiale usa il tasto `Tlap`.
 
 ### 10.2 Blocco
@@ -571,7 +609,7 @@ Dove ci sono i **segnali bassi**, gli istradamenti si comandano come gli itinera
 ### 10.3 Impianto disabilitato e telecomando
 
 - Con `Dis` la stazione è disabilitata e i deviatoi restano sul corretto tracciato.
-- Con `TP` si attiva il **tracciato permanente**: gli itinerari di corsa si comandano da soli all'avvicinarsi dei treni e i segnali mostrano la **P luminosa**.
+- Con `TP` si attiva il **tracciato permanente**: gli itinerari di corsa si comandano da soli all'avvicinarsi dei treni e i segnali mostrano la **P luminosa**: fissa se tutto è regolare, lampeggiante se il treno deve verificare i deviatoi [[8]](#rif-8).
 - Con il telecomando i comandi arrivano dal posto centrale e svolgono la funzione dei pulsanti.
 
 ### 10.4 Varianti di ACEI
@@ -589,6 +627,7 @@ Dove ci sono i **segnali bassi**, gli istradamenti si comandano come gli itinera
 | Termine | Significato |
 | --- | --- |
 | **ACC / ACCM** | Apparato centrale computerizzato / multistazione |
+| **Avanzamento / avvio** | Segnali di soccorso per superare un segnale chiuso |
 | **Bloccamento** | Vincolo che immobilizza gli enti di un itinerario |
 | **C.d.b.** | Circuito di binario |
 | **Controllo** | Conferma elettrica della posizione e della fermascambiatura |
@@ -619,6 +658,7 @@ Consultati il 27 dicembre 2026.
 5. <a id="rif-5"></a>A. Martino, [*Funzionamento degli apparati ACEI*](https://www.segnalifs.it/sfi/it/ac/N_aceiesempio.htm), Segnali Ferroviari Italiani. Letto da copia salvata.
 6. <a id="rif-6"></a>Wikipedia, [*Apparato centrale elettrico a itinerari*](https://it.wikipedia.org/wiki/Apparato_centrale_elettrico_a_itinerari). Storia, schemi e costruttori.
 7. <a id="rif-7"></a>RFI, [*Sistemi di supervisione e regolazione*](https://www.rfi.it/it/Sicurezza-e-tecnologie/tecnologie/ccs/Sistemi-di-supervisione-e-regolazione.html).
+8. <a id="rif-8"></a>A. Martino, *La segnaletica ferroviaria italiana* nella infrastruttura ferroviaria nazionale gestita da RFI, edizione personalizzata aggiornata al 10 dicembre 2026, PDF distribuito da [Segnali Ferroviari Italiani](https://www.segnalifs.it/). Rielaborazione privata dei testi normativi RFI: punti 2.1.4, 2.5.4, 2.8, 2.10.1, 3.2 e 16.1.
 
 ### Altre fonti consultate
 
