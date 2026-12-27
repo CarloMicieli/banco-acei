@@ -122,6 +122,6 @@ would get it from the webview, but in the agent's preliminary tests it was slowe
 
 ## Method
 
-[`spike/shared/README.md`](https://github.com/CarloMicieli/rusty-rails/blob/spike/acei-egui/spike/shared/README.md) defines the benchmark and `spike/shared/tools/measure.py` samples CPU, memory and GPU from outside. Three alternating
+[ACEI_SPIKE_SHARED_BOARD.md](ACEI_SPIKE_SHARED_BOARD.md) defines the shared data and the benchmark and `spike/shared/tools/measure.py` samples CPU, memory and GPU from outside. Three alternating
 repetitions per application and size on the real display on 27 December 2026, release builds, vsync on, Full HD in a 1920 x 1080 pixel window, 4K in full screen.
 Each branch has its own data in `results/final/`. The other files in `results/` are the agents' preliminary runs, made under other conditions.
