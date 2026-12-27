@@ -174,6 +174,10 @@ Il quadro ripete le luci effettive del segnale. Nei simboli del progetto lo stan
 
 La luce rossa sopra un'altra luce **non** significa quindi via impedita. La velocità da rispettare è quella annunciata dall'avviso precedente.
 
+**Vela tonda e vela quadra.** Un segnale posto **a destra** del binario ha la vela quadrata; a sinistra, o sull'asse del binario, è rotonda [[8]](#rif-8). Il significato delle luci non cambia. Sul quadro le luci sono disegnate quadrate; la forma del simbolo è ricavata da due quadri disegnati, non da una fotografia.
+
+<img src="../symbols/quadro/segnale-vela-quadra-2-luci-rosso.svg" width="100" alt="Segnale a vela quadra (a destra del binario), due luci: rosso">
+
 **Segnali di soccorso e spie**
 
 | Simbolo | Aspetto | Significato |

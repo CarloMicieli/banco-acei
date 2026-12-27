@@ -72,6 +72,17 @@ Sono una **prima serie**: disegni originali ispirati alla simbologia descritta n
 | <img src="quadro/segnale-partenza-condizioni.svg" width="90" alt=""> | [`segnale-partenza-condizioni.svg`](quadro/segnale-partenza-condizioni.svg) | Segnale di partenza a via libera con spia delle condizioni accesa |
 | <img src="quadro/segnale-partenza-tb.svg" width="90" alt=""> | [`segnale-partenza-tb.svg`](quadro/segnale-partenza-tb.svg) | Segnale di partenza a via impedita con spia lampeggiante per azionamento del Tb |
 | <img src="quadro/segnale-spento.svg" width="90" alt=""> | [`segnale-spento.svg`](quadro/segnale-spento.svg) | Segnale spento: manca il controllo |
+| <img src="quadro/segnale-vela-quadra-1-luce-rosso.svg" width="90" alt=""> | [`segnale-vela-quadra-1-luce-rosso.svg`](quadro/segnale-vela-quadra-1-luce-rosso.svg) | Segnale a vela quadra (a destra del binario), una luce: rosso |
+| <img src="quadro/segnale-vela-quadra-2-luci-giallo-lampeggiante.svg" width="90" alt=""> | [`segnale-vela-quadra-2-luci-giallo-lampeggiante.svg`](quadro/segnale-vela-quadra-2-luci-giallo-lampeggiante.svg) | Segnale a vela quadra (a destra del binario), due luci: giallo lampeggiante |
+| <img src="quadro/segnale-vela-quadra-2-luci-giallo-verde-lampeggianti.svg" width="90" alt=""> | [`segnale-vela-quadra-2-luci-giallo-verde-lampeggianti.svg`](quadro/segnale-vela-quadra-2-luci-giallo-verde-lampeggianti.svg) | Segnale a vela quadra (a destra del binario), due luci: giallo e verde lampeggianti insieme |
+| <img src="quadro/segnale-vela-quadra-2-luci-giallo-verde.svg" width="90" alt=""> | [`segnale-vela-quadra-2-luci-giallo-verde.svg`](quadro/segnale-vela-quadra-2-luci-giallo-verde.svg) | Segnale a vela quadra (a destra del binario), due luci: giallo e verde fissi |
+| <img src="quadro/segnale-vela-quadra-2-luci-giallo.svg" width="90" alt=""> | [`segnale-vela-quadra-2-luci-giallo.svg`](quadro/segnale-vela-quadra-2-luci-giallo.svg) | Segnale a vela quadra (a destra del binario), due luci: giallo |
+| <img src="quadro/segnale-vela-quadra-2-luci-rosso-giallo.svg" width="90" alt=""> | [`segnale-vela-quadra-2-luci-rosso-giallo.svg`](quadro/segnale-vela-quadra-2-luci-rosso-giallo.svg) | Segnale a vela quadra (a destra del binario), due luci: rosso e giallo |
+| <img src="quadro/segnale-vela-quadra-2-luci-rosso-verde.svg" width="90" alt=""> | [`segnale-vela-quadra-2-luci-rosso-verde.svg`](quadro/segnale-vela-quadra-2-luci-rosso-verde.svg) | Segnale a vela quadra (a destra del binario), due luci: rosso e verde |
+| <img src="quadro/segnale-vela-quadra-2-luci-rosso.svg" width="90" alt=""> | [`segnale-vela-quadra-2-luci-rosso.svg`](quadro/segnale-vela-quadra-2-luci-rosso.svg) | Segnale a vela quadra (a destra del binario), due luci: rosso |
+| <img src="quadro/segnale-vela-quadra-2-luci-verde.svg" width="90" alt=""> | [`segnale-vela-quadra-2-luci-verde.svg`](quadro/segnale-vela-quadra-2-luci-verde.svg) | Segnale a vela quadra (a destra del binario), due luci: verde |
+| <img src="quadro/segnale-vela-quadra-3-luci-rosso-giallo-giallo.svg" width="90" alt=""> | [`segnale-vela-quadra-3-luci-rosso-giallo-giallo.svg`](quadro/segnale-vela-quadra-3-luci-rosso-giallo-giallo.svg) | Segnale a vela quadra (a destra del binario), tre luci: rosso e due gialli |
+| <img src="quadro/segnale-vela-quadra-spento.svg" width="90" alt=""> | [`segnale-vela-quadra-spento.svg`](quadro/segnale-vela-quadra-spento.svg) | Segnale a vela quadra (a destra del binario), due luci: spento, manca il controllo |
 
 ## Banco di manovra
 
@@ -111,7 +122,8 @@ Sono una **prima serie**: disegni originali ispirati alla simbologia descritta n
 
 ## Da disegnare
 
-- Altri aspetti dei segnali a tre luci, segnali a candeliere, segnali bassi e segnali con vela quadra
+- Altri aspetti dei segnali a tre luci, segnali a candeliere e segnali bassi
+- Vela quadra con segnale di avanzamento o di avvio, o con spie sullo stante
 - Deviatoi inglesi, fermadeviatoi e scarpe fermacarri
 - Levette `PL`, `Fd`, `Te`, `Tsm`, `Tbo`, `Tcl`, `Bj`, `Dis`, `TP`
 - Tasti del blocco conta-assi e del blocco banalizzato

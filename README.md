@@ -7,6 +7,8 @@
 
 Rusty Rails is a desktop application that recreates an ACEI railway interlocking control panel, featuring illuminated track diagrams and interactive controls.
 
+> 🚧 **Early development:** the features below are planned and not yet available.
+
 It offers two operating modes:
 
 - **Simulation Mode** – Experiment with a virtual ACEI panel and simulate railway operations.
