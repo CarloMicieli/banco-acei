@@ -1,0 +1,29 @@
+[package]
+name = "acei-gpui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+# Both from crates.io. Wayland only: the X11 backend links libxkbcommon-x11,
+# whose development package is not installed here.
+gpui = { version = "=0.3.0", default-features = false, features = ["wayland"] }
+gpui_platform = { version = "=0.3.0", default-features = false, features = ["wayland"] }
+resvg = { version = "0.49", default-features = false }
+image = { version = "0.25", default-features = false, features = ["png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+smallvec = "1"
+
+[features]
+# Offscreen screenshots (--screenshot FILE) through GPUI's own headless renderer.
+screenshot = ["gpui/test-support", "gpui_platform/test-support"]
+
+[profile.release]
+debug = false
+strip = "debuginfo"
+
+[profile.dev]
+debug = false
