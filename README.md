@@ -1,11 +1,9 @@
-# Rusty Rails 🚂
+# Banco Acei 🚂
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-![GitHub last commit](https://img.shields.io/github/last-commit/CarloMicieli/rusty-rails)
-[![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Tauri 2](https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white)](https://v2.tauri.app/)
+![GitHub last commit](https://img.shields.io/github/last-commit/CarloMicieli/banco-acei)
 
-Rusty Rails is a desktop application that recreates an ACEI railway interlocking control panel, featuring illuminated track diagrams and interactive controls.
+Banco Acei is a desktop application that recreates an ACEI railway interlocking control panel, featuring illuminated track diagrams and interactive controls.
 
 > 🚧 **Early development:** the features below are planned and not yet available.
 
