@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="90" viewBox="0 0 120 90" role="img">
+  <title>Circuito di binario occupato o guasto: striscia rossa</title>
+  <rect x="0.5" y="0.5" width="119" height="89" fill="#cbcbc6" stroke="#8d8d88"/>
+  <rect x="3" y="44" width="114" height="12" fill="#161616"/>
+  <circle cx="14" cy="50" r="3.4" fill="#ff2b1c"/>
+  <circle cx="24" cy="50" r="3.4" fill="#ff2b1c"/>
+  <circle cx="34" cy="50" r="3.4" fill="#ff2b1c"/>
+  <circle cx="50" cy="50" r="3.4" fill="#ff2b1c"/>
+  <circle cx="60" cy="50" r="3.4" fill="#ff2b1c"/>
+  <circle cx="70" cy="50" r="3.4" fill="#ff2b1c"/>
+  <circle cx="86" cy="50" r="3.4" fill="#ff2b1c"/>
+  <circle cx="96" cy="50" r="3.4" fill="#ff2b1c"/>
+  <circle cx="106" cy="50" r="3.4" fill="#ff2b1c"/>
+  <text x="60" y="34" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0a7a35" text-anchor="middle">12</text>
+</svg>

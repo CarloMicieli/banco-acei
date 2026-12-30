@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="90" viewBox="0 0 120 90" role="img">
+  <title>Segnale a due luci: giallo lampeggiante</title>
+  <rect x="0.5" y="0.5" width="119" height="89" fill="#cbcbc6" stroke="#8d8d88"/>
+  <line x1="14" y1="45" x2="76" y2="45" stroke="#161616" stroke-width="3"/>
+  <line x1="14" y1="34" x2="14" y2="56" stroke="#161616" stroke-width="3"/>
+  <line x1="78" y1="45" x2="102" y2="45" stroke="#161616" stroke-width="3"/>
+  <circle cx="102" cy="45" r="10" fill="#55554f" stroke="#161616" stroke-width="2.0"/>
+  <circle cx="102" cy="45" r="10" fill="#ffc21a" stroke="#161616" stroke-width="2.0"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></circle>
+  <circle cx="78" cy="45" r="10" fill="#55554f" stroke="#161616" stroke-width="2.0"/>
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#161616" text-anchor="middle">A</text>
+</svg>
