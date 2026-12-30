@@ -1,0 +1,122 @@
+{
+ "app": "egui",
+ "width": 3840,
+ "height": 2160,
+ "startup_ms": 268.526794,
+ "command": [
+  "spike/egui/target/release/acei-egui",
+  "--fullscreen"
+ ],
+ "processes": [
+  "acei-egui"
+ ],
+ "peak_vram_mib": 267,
+ "gpu_baseline": {
+  "util_pct": 14.9,
+  "power_w": 24.945
+ },
+ "phases": {
+  "s1": {
+   "frames": 296,
+   "fps": 59.123,
+   "interval_avg": 16.915,
+   "interval_p99": 25.714,
+   "interval_max": 29.751,
+   "work_avg": 0.632,
+   "work_p99": 1.171,
+   "work_max": 1.348,
+   "cpu_pct": 7.914,
+   "pss_mib": 95.426,
+   "gpu_util_pct": 3.25,
+   "gpu_power_w": 43.444,
+   "gpu_clock_mhz": 1618.625
+  },
+  "s2": {
+   "frames": 294,
+   "fps": 58.786,
+   "interval_avg": 17.012,
+   "interval_p99": 25.445,
+   "interval_max": 26.036,
+   "work_avg": 0.681,
+   "work_p99": 1.21,
+   "work_max": 1.225,
+   "cpu_pct": 8.121,
+   "pss_mib": 95.715,
+   "gpu_util_pct": 16.917,
+   "gpu_power_w": 34.144,
+   "gpu_clock_mhz": 1304.083
+  },
+  "s3": {
+   "frames": 293,
+   "fps": 58.544,
+   "interval_avg": 17.066,
+   "interval_p99": 30.964,
+   "interval_max": 37.65,
+   "work_avg": 0.709,
+   "work_p99": 1.176,
+   "work_max": 1.28,
+   "cpu_pct": 8.329,
+   "pss_mib": 95.915,
+   "gpu_util_pct": 22.375,
+   "gpu_power_w": 32.113,
+   "gpu_clock_mhz": 1441.167
+  },
+  "zoom": {
+   "frames": 297,
+   "fps": 59.293,
+   "interval_avg": 16.866,
+   "interval_p99": 25.036,
+   "interval_max": 32.13,
+   "work_avg": 0.544,
+   "work_p99": 2.224,
+   "work_max": 3.006,
+   "cpu_pct": 10.226,
+   "pss_mib": 104.345,
+   "gpu_util_pct": 23.167,
+   "gpu_power_w": 32.663,
+   "gpu_clock_mhz": 1459.125
+  },
+  "switch": {
+   "frames": 531,
+   "fps": 58.969,
+   "interval_avg": 16.956,
+   "interval_p99": 26.42,
+   "interval_max": 41.417,
+   "work_avg": 0.67,
+   "work_p99": 1.151,
+   "work_max": 1.328,
+   "cpu_pct": 8.155,
+   "pss_mib": 106.825,
+   "gpu_util_pct": 21.75,
+   "gpu_power_w": 32.023,
+   "gpu_clock_mhz": 1420.341
+  },
+  "idle": {
+   "frames": 2,
+   "fps": 0.4,
+   "interval_avg": 14.891,
+   "interval_p99": 14.891,
+   "interval_max": 14.891,
+   "work_avg": 0.688,
+   "work_p99": 0.835,
+   "work_max": 0.835,
+   "cpu_pct": 0.211,
+   "pss_mib": 106.873,
+   "gpu_util_pct": 15.75,
+   "gpu_power_w": 24.768,
+   "gpu_clock_mhz": 811.542
+  }
+ },
+ "update_ms": {
+  "n": 30,
+  "avg": 0.017,
+  "median": 0.016,
+  "max": 0.032
+ },
+ "latency_ms": {
+  "n": 30,
+  "avg": 16.423,
+  "median": 16.662,
+  "max": 24.391
+ }
+}
